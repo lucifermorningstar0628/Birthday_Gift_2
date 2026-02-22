@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fireworks" aria-hidden="true">
+        <span class="firework f1"></span>
+        <span class="firework f2"></span>
+        <span class="firework f3"></span>
+        <span class="firework f4"></span>
+        <span class="firework f5"></span>
+        <span class="firework f6"></span>
+    </div>
+
+    <header class="hero">
+        <div class="balloons" aria-hidden="true">
+            <span class="balloon b1"></span>
+            <span class="balloon b2"></span>
+            <span class="balloon b3"></span>
+            <span class="balloon b4"></span>
+            <span class="balloon b5"></span>
+            <span class="balloon b6"></span>
+        </div>
+
+        <div class="hero-content">
+            <h1>🎉 Happy Birthday! 🎂</h1>
+            <p id="birthdayMessage" class="typewriter-message">
+                Wishing you a day full of smiles, love, laughter, and unforgettable memories.
+                May the year ahead sparkle like fireworks!
+            </p>
+
+            <div class="cake" aria-hidden="true">
+                <span class="candle"></span>
+                <span class="layer top"></span>
+                <span class="layer mid"></span>
+                <span class="layer base"></span>
+            </div>
+
+            <button id="scrollToPhotos" class="scroll-btn" type="button">Click Here</button>
+        </div>
+    </header>
+
+    <section id="photos" class="photo-section">
+        <h2>Memory Lane 📸</h2>
+        <main
+            id="collage"
+            class="collage"
+            data-image-count="12"
+            data-image-folder="img"
+            data-image-extension="jpg"
+        ></main>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
